@@ -30,11 +30,11 @@ header#acasa {
     border-radius: 0;
     overflow: hidden;
 }
-
 #carouselVantera .carousel-item,
 #carouselVantera .carousel-item img {
     border-radius: 0;
 }
+/* Dimensiunea și luminozitate */
 #carouselVantera .carousel-item img {
     width: 100%;
     height: 450px;
