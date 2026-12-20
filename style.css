@@ -15,7 +15,6 @@
         }
        
 /* Dimensiunea caruselului */
-/* Dimensiunea caruselului */
 header#acasa {
     width: 100%;
     margin: 0;
@@ -23,15 +22,17 @@ header#acasa {
 }
 
 #carouselVantera {
-    width: 100%;
-    margin: 0;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
     border-radius: 0;
+    overflow: hidden;
 }
 
 #carouselVantera .carousel-item,
 #carouselVantera .carousel-item img {
     border-radius: 0;
-/* Dimensiunea și luminozitatea imaginilor */
+}
 #carouselVantera .carousel-item img {
     width: 100%;
     height: 450px;
