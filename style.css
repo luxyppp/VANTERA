@@ -31,10 +31,10 @@ header#acasa {
 #carouselVantera .carousel-item,
 #carouselVantera .carousel-item img {
     border-radius: 0;
-}mensiunea și luminozitatea imaginilor */
+/* Dimensiunea și luminozitatea imaginilor */
 #carouselVantera .carousel-item img {
     width: 100%;
-    height: 350px;
+    height: 450px;
     object-fit: cover;
     filter: brightness(65%);
 }
