@@ -34,7 +34,7 @@ header#acasa {
 #carouselVantera .carousel-item img {
     border-radius: 0;
 }
-/* Dimensiunea și luminozitate */
+/* Dimensiune și luminozitate */
 #carouselVantera .carousel-item img {
     width: 100%;
     height: 450px;
@@ -56,7 +56,7 @@ header#acasa {
 #carouselVantera .carousel-caption {
     z-index: 2;
 }
-/* Adaptare pentru telefon */
+/* pentru telefon */
 @media (max-width: 576px) {
     #carouselVantera {
         overflow: hidden;
@@ -304,7 +304,7 @@ body::after {
     }
 }
 
-/* SECTIUNEA ECHIPA */
+/* ECHIPA */
 
 .echipa-container {
     background-color: #F4F1EB;
@@ -387,7 +387,7 @@ body::after {
     margin-left: 8px;
 }
 
-/* TELEFON */
+/* telefon */
 @media (max-width: 576px) {
     .echipa-container {
         padding: 25px 15px;
@@ -402,7 +402,7 @@ body::after {
         height: 130px;
     }
 }
-/* ECHIPA - ECRANE 4K */
+/*  4K */
 @media (min-width: 2000px) {
 
     #echipa.container {
@@ -571,7 +571,7 @@ body::after {
     pointer-events: none;
 }
 
-/* TELEFON */
+/* telefon */
 
 @media (max-width: 576px) {
 
@@ -593,7 +593,7 @@ body::after {
     }
 }
 
-/* ECRANE 4K */
+/*  4K */
 
 @media (min-width: 2000px) {
 
@@ -624,7 +624,6 @@ body::after {
         font-size: 17px;
     }
 }
-/* ALINIERE DESPRE NOI CU CARUSELUL */
 
 /* SPATIERE DESPRE NOI */
 
@@ -641,7 +640,7 @@ body::after {
     }
 }
 
-/* ECRANE 4K */
+/* 4K */
 @media (min-width: 2000px) {
     #despre.container {
         width: 90%;
