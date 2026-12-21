@@ -16,10 +16,7 @@
        
 /* Dimensiunea caruselului */
 header#acasa {
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100vw;
+    width: 100%;
     margin: 0;
     padding: 0;
 }
